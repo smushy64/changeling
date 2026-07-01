@@ -4,6 +4,13 @@
 
 Changelog generator for my personal projects.
 
+## Usage
+
+- run script. CHANGELOG.md will be created in the current repo
+```sh
+./changeling.sh
+```
+
 ## Conventions
 
 | type  | meaning                   | public facing        |
