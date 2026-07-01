@@ -56,7 +56,7 @@ END {
         if (size[v] != 0) {
             print "##" v
 
-            for (i = 1; i <= size[v]; i++) {
+            for (i = size[v] + 1; i-- > 1;) {
                 print " - " groups[v, i]
             }
 
