@@ -12,6 +12,6 @@ Changelog generator for my personal projects.
 | fix   | bug fixed                 | yes                  |
 | task  | minor change to code      | no                   |
 | chore | minor change to repo      | no                   |
-| break | breaking change to API    | yes (lib only)       |
+| break | breaking change to API    | yes                  |
 | bump  | updated version           | yes (version number) |
 
